@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piedra, Papel o Tijera - Básico</title>
+    <link rel="stylesheet" href="styles-basico.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas" width="500" height="300"></canvas>
+        <div class="buttons">
+            <button onclick="playGame('piedra')">🗿</button>
+            <button onclick="playGame('papel')">📄</button>
+            <button onclick="playGame('tijera')">✂️</button>
+        </div>
+        <div class="result" id="resultDisplay">¡Elige tu jugada!</div>
+        <div class="score" id="scoreDisplay">Tú: 0 | CPU: 0</div>
+    </div>
+    <script src="script-basico.js"></script>
+</body>
+</html>
